@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-094219-8C54-CostaQuantitativeUpperBoundForThreeTermErdosSarkozyThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "503b16238ec70972e193647b7f5fa4024b8c668851b04a6366575f34c76d2bcf",
+      "source": {
+        "revision": "d9d5216e593ee426773b7ae525baa5ebcc0721f8",
+        "path": "README.md",
+        "sha256": "e8bfa6cabfe4af1967b144caf972923348fa882b5dfa85dc897302e435dac9aa",
+        "authors": [
+          "Simone Costa"
+        ],
+        "locator": "arXiv:2609.06303v2, printed p. 2, Theorem 1.1, inequality (1). Proof in Section 4.3, printed pp. 9–10.",
+        "prior_credit": "Paul Erdős and András Sárközy posed the estimation problem. Simone Costa proves the stated quantitative upper bound in Section 4.3 of his revised preprint, including the estimate giving the coefficient 0.511 in inequality (1)."
+      },
+      "reading": {
+        "en": {
+          "statement": "For integers $k\\ge 3$ and $n\\ge 1$, let $g_k(n)$ be the least positive integer $N$ such that there is an $n$-element set $A\\subseteq\\{1,\\ldots,N\\}$ whose subset sums contain no nonconstant $k$-term arithmetic progression.\n\nFor every real $\\varepsilon>0$, there exists an integer $n_0\\ge 1$ such that for every integer $n\\ge n_0$,\n\n$$\ng_3(n)\\le \\left(\\frac{511}{1000}+\\varepsilon\\right)\\frac{3^n}{n^{1/3}}.\n$$",
+          "title": "Costa’s quantitative upper bound for the three-term Erdős–Sárközy threshold",
+          "value": "The statement fixes Costa’s coefficient of 511 thousandths and the cube-root saving from the base-three exponential scale. It applies to every sufficiently large positive size for each prescribed positive error."
+        },
+        "zh": {
+          "statement": "设 $k\\ge 3$ 和 $n\\ge 1$ 为整数。记 $g_k(n)$ 为满足下列条件的最小正整数 $N$。存在一个含 $n$ 个元素的集合 $A\\subseteq\\{1,\\ldots,N\\}$，其子集和中没有非恒定的 $k$ 项等差数列。\n\n对每个实数 $\\varepsilon>0$，都存在整数 $n_0\\ge 1$，使得对每个整数 $n\\ge n_0$，都有\n\n$$\ng_3(n)\\le \\left(\\frac{511}{1000}+\\varepsilon\\right)\\frac{3^n}{n^{1/3}}.\n$$",
+          "title": "Costa 对埃尔德什—萨尔克齐三项等差回避阈值的定量上界",
+          "value": "此命题固定 Costa 给出的千分之五百一十一这一系数，以及相对于以三为底的指数尺度所节省的立方根因子。任给正误差，上界对每个充分大的正整数规模都成立。"
+        }
+      }
+    }
+  }
 }
